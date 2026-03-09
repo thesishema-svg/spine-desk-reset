@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", serif;
+  --font-sans: "DM Sans", sans-serif;
+
+  --color-sanctuary-bg: #FAFAF8;
+  --color-coral-accent: #E04F3E;
+  --color-olive-secondary: #6B7F5E;
+  --color-charcoal-text: #1A1A1A;
+}
+
+@utility text-fluid-h1 {
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+}
+
+@utility text-fluid-h2 {
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+}
+
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 24px);
+}
+
+@layer base {
+  body {
+    @apply bg-sanctuary-bg text-charcoal-text font-sans antialiased;
+    min-height: 100vh;
+    min-height: -webkit-fill-available;
+  }
+  html {
+    height: -webkit-fill-available;
+  }
+}
